@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-gray-50 text-gray-900; font-family: Inter, system-ui, 'Segoe UI', Roboto, sans-serif; }
+}
+
+.print-only { display: none; }
+@media print {
+  .no-print { display: none !important; }
+  .print-only { display: block; }
+  body, .bg-gray-50 { background: #fff !important; }
+  main { overflow: visible !important; }
+  .h-screen { height: auto !important; overflow: visible !important; }
+  .shadow-sm, .shadow { box-shadow: none !important; }
+}
