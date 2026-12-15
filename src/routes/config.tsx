@@ -86,5 +86,5 @@ export const ROUTES: AppRoute[] = [
   { path: '/settings', label: 'Company & Settings', module: 'settings', icon: Settings, group: 'Administration', nav: true, element: p(() => import('@/pages/settings/SettingsPage')) },
   { path: '/audit', label: 'Audit Log', module: 'audit', icon: History, group: 'Administration', nav: true, element: p(() => import('@/pages/settings/AuditLogPage')) },
   { path: '/account', label: 'My Account', module: 'dashboard', element: p(() => import('@/pages/auth/AccountPage')) },
-  { path: '/integrations', label: 'Integrations', module: 'settings', icon: Plug, group: 'Administration', nav: false, element: p(() => import('@/pages/settings/IntegrationsPage')) },
+  { path: '/integrations', label: 'Integrations', module: 'settings', icon: Plug, group: 'Administration', nav: true, element: p(() => import('@/pages/settings/IntegrationsPage')) },
 ];
